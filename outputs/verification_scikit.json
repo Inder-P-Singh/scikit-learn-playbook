@@ -1,0 +1,5 @@
+{
+    "script": "02_train_model",
+    "model_exists": true,
+    "n_train_rows": 800
+}
