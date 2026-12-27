@@ -51,7 +51,7 @@ def test_full_pipeline_run():
     assert result_prepare.returncode == 0, f"01_prepare_data.py failed: {result_prepare.stderr}"
     assert os.path.exists(data_file), f"Data file {data_file} not created."
     df = pd.read_csv(data_file)
-    assert len(df) == 100, "Generated CSV does not have 100 rows."
+    assert len(df) == 1000, "Generated CSV does not have 1000 rows."
     assert all(col in df.columns for col in ['id', 'feature1', 'feature2', 'category', 'target']), "Missing expected columns in CSV."
     print(f"Data preparation successful. {data_file} exists.")
 
