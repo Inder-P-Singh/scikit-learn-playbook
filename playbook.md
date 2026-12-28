@@ -49,7 +49,7 @@ Each script in the `programs/` directory serves a distinct purpose in the ML pip
 
 ### 1. `01_prepare_data.py`: Data Generation
 
-This script is responsible for creating a synthetic dataset, `sample_sales.csv`, which will be used for training and evaluation. It generates 100 rows with a mix of numerical and categorical features, along with a binary target variable.
+This script is responsible for creating a synthetic dataset, `sample_sales.csv`, which will be used for training and evaluation. It generates 1000 rows with a mix of numerical and categorical features, along with a binary target variable.
 
 ```python
 # programs/01_prepare_data.py
@@ -57,7 +57,7 @@ This script is responsible for creating a synthetic dataset, `sample_sales.csv`,
 
 # Generate synthetic data
 np.random.seed(42)
-num_rows = 100
+num_rows = 1000
 data = {
     'id': np.arange(num_rows),
     'feature1': np.random.rand(num_rows) * 100, # Float feature
